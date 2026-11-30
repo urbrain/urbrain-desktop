@@ -9,7 +9,7 @@ use tauri_plugin_notification::NotificationExt;
 /// to the same place, and what each sees follows the account. It is loaded
 /// TOP-LEVEL at its own *.urbrain.ai origin (not bundled/iframed) so its cookie
 /// auth works exactly like the browser — same site as api.urbrain.ai.
-const PANEL_URL: &str = "https://business.urbrain.ai";
+const PANEL_URL: &str = "https://app.urbrain.ai";
 
 /// Show or hide the main window
 fn toggle_window<R: Runtime>(app: &tauri::AppHandle<R>) {
