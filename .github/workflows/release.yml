@@ -3,10 +3,11 @@
 # and publishes them to this repo's Releases. The website's Download page reads
 # the latest release from here.
 #
-# Note: the desktop app is a thin native shell that loads the LIVE web apps
-# (client.urbrain.ai / business.urbrain.ai) top-level, so their same-site cookie
-# auth works. It does NOT bundle the front-ends — no sibling checkout, no
-# CLIENT_CHECKOUT_TOKEN. frontendDist is just a small placeholder (../frontend).
+# Note: the desktop app is a thin native shell that loads the LIVE panel
+# (business.urbrain.ai, the one panel for personal and business accounts)
+# top-level, so its same-site cookie auth works. It does NOT bundle the
+# front-end — no sibling checkout, no CLIENT_CHECKOUT_TOKEN. frontendDist is
+# just a small placeholder (../frontend).
 #
 # Secrets (code signing / auto-update):
 #   APPLE_CERTIFICATE, APPLE_CERTIFICATE_PASSWORD, APPLE_SIGNING_IDENTITY,
